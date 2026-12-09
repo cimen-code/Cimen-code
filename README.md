@@ -11,6 +11,10 @@ I am building practical software solutions at the intersection of web developmen
 - **Databases and tools:** PostgreSQL, SQL, Git, GitHub, Maven
 - **Current AI focus:** LLM integration, AI agents, workflow automation, model evaluation, and independent quality assurance
 
+**[Personal portfolio](https://cimen-code.github.io/Cimen-code/)** · **[Live e-commerce frontend demo](https://workintech-frontend-final-ecommerce.vercel.app/)**
+
+The deployed storefront is a frontend demo; its live API configuration has not been independently confirmed.
+
 ## Selected projects
 
 | Project | Focus | Source code |
