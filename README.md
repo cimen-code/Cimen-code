@@ -18,7 +18,7 @@ I am building practical software solutions at the intersection of web developmen
 | Full Stack E-Commerce Application | Workintech capstone; React frontend and Java/Spring Boot backend | [Frontend](https://github.com/cimen-code/workintech-frontend-final-ecommerce) · [Backend](https://github.com/cimen-code/workintech-backend-final-ecommerce) |
 | Twitter Clone REST API | Workintech project; backend architecture, relational databases, and API security | [Repository](https://github.com/cimen-code/FSWEB-s19-Challenge) |
 | Login Form E2E Testing | Frontend testing exercises | [Repository](https://github.com/cimen-code/workintech-login-form-e2e) |
-| Alfred Fusion | Ongoing personal AI systems project; agent orchestration, AI-assisted development, structured evaluation, and human-supervised automation | Project overview on [LinkedIn](https://www.linkedin.com/in/cimenhakan) |
+| Alfred Fusion | Ongoing personal AI systems project; agent orchestration, AI-assisted development, structured evaluation, and human-supervised automation | [Public case study](ALFRED_FUSION.md) |
 
 The Workintech projects are educational, AI-assisted development projects. Alfred Fusion is an ongoing project; its private implementation is not part of this public portfolio.
 
